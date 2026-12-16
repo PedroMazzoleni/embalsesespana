@@ -1,8 +1,8 @@
 {
   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico/Historico-de-embalses/BD-Embalses.zip",
-  "downloaded_at": "2026-12-11T07:48:01.241Z",
-  "zip_bytes": 10381967,
-  "zip_sha256": "aefa7e0c04d562cb19a849bff9ac3b66ebcdd75620517a1568fefc4a43f8f5a8",
+  "downloaded_at": "2026-12-16T08:11:12.747Z",
+  "zip_bytes": 10388076,
+  "zip_sha256": "309000642f612bab5f0e6bc88505bccc31ac5ac75838d571fc77cdc6aba47a83",
   "table_name": "T_Datos Embalses 1988-2026",
   "columns": [
     "AMBITO_NOMBRE",
@@ -12,8 +12,8 @@
     "AGUA_ACTUAL",
     "ELECTRICO_FLAG"
   ],
-  "rows": 726467,
-  "latest_date": "2026-12-08",
+  "rows": 726842,
+  "latest_date": "2026-12-15",
   "csv_sha256": {
     "embalses-1987.csv": "64d45e109af0640e26a1a68887a397ef90d5b827ed8b61e991886bafb9abb808",
     "embalses-1988.csv": "01ffb4415458e5afe73533f592fe592b0a897c2bd216c4a9c96f893378271337",
@@ -54,6 +54,6 @@
     "embalses-2023.csv": "d6283f23b72dd1b423cffbe0d7bec95f57b67adbebf500f6bde109cb97345882",
     "embalses-2024.csv": "ddbd45a35edbf0010f54660aee3b3f2e96c592787b2fe6fb3e21d3e4156ffe35",
     "embalses-2025.csv": "b4bf90dc84e3b99cbeb41fe14ddb88a102ce73fa46ecbd99a0cd46ad4fa5b82d",
-    "embalses-2026.csv": "f2ac05a43151daa3c3ef084a89ecb71fbbcbbb83a6b3167992ce54815e788d4f"
+    "embalses-2026.csv": "0384af7a7375c0cf1260e62423ee6994f0698acd3b1060d80f1ddbbd034032f8"
   }
 }
